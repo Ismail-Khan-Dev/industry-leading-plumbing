@@ -25,11 +25,10 @@ Elite Plumbing is a cutting-edge web application designed for elite plumbing ser
 ## 📂 Project Structure
 
 ```text
-├── app/                # Main React application
-│   ├── src/            # Components, sections, and logic
-│   ├── public/         # Static assets
-│   └── ...            # Config files
-├── images/             # Raw image assets
+├── src/                # Components, sections, and logic
+├── public/             # Static assets (images, etc.)
+├── package.json        # Project dependencies
+├── index.html          # Entry point
 └── tech-spec.md        # Technical requirements and roadmap
 ```
 
@@ -37,18 +36,18 @@ Elite Plumbing is a cutting-edge web application designed for elite plumbing ser
 
 To start the development server:
 
-1. Navigate to the `app` directory:
-   ```bash
-   cd app
-   ```
-2. Install dependencies:
+1. Install dependencies:
    ```bash
    npm install
    ```
-3. Run the development server:
+2. Run the development server:
    ```bash
    npm run dev
    ```
+
+## 🚀 Deployment
+
+This project is optimized for **Zero-Config Vercel Deployment**. Simply connect your GitHub repository to Vercel, and it will automatically detect the build settings.
 
 ## 📜 License
 
